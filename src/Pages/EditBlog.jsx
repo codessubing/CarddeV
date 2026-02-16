@@ -34,7 +34,7 @@ function EditBlog() {
     useEffect(() => {
         const fetchSingleBlog = async () => {
             try {
-                const response = await axios.get("https://mern3-node.onrender.com/blog/" + id)
+                const response = await axios.get("https://react-backend-xyu2.onrender.com/blog/" + id)
                 if (response.status === 200) {
                     setData({
                         title: response.data.data.title, 
