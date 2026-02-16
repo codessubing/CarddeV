@@ -13,7 +13,7 @@ function SingleBlog() {
         const fetchSingleBlog = async () => {
             try {
                 setLoading(true)
-                const response = await axios.get("https://react-backend-xyu2.onrender.com/blog/" + id)
+                const response = await axios.get("https://react-backend-bstb.onrender.com/blog/" + id)
                 setBlog(response.data.data)
             } catch (error) {
                 console.error("Error fetching blog:", error)

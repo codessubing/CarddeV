@@ -34,7 +34,7 @@ function EditBlog() {
     useEffect(() => {
         const fetchSingleBlog = async () => {
             try {
-                const response = await axios.get("https://react-backend-xyu2.onrender.com/blog/" + id)
+                const response = await axios.get("https://react-backend-bstb.onrender.com/blog/" + id)
                 if (response.status === 200) {
                     setData({
                         title: response.data.data.title, 
@@ -69,7 +69,7 @@ function EditBlog() {
         
         try {
             const response = await axios.patch(
-                "https://localhost:5173/blog/" + id, 
+                "https://react-backend-bstb.onrender.com/blog/" + id, 
                 formData,
                 {
                     headers: {
