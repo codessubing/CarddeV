@@ -39,7 +39,7 @@ function CreateBlog() {
         
         try {
             const response = await axios.post(
-                "https://react-backend-bstb.onrender.com/",
+                "https://react-backend-bstb.onrender.com/blog/",
                 formData,
                 {
                     headers: {
